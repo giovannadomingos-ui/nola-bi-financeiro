@@ -1,0 +1,4 @@
+'use client';
+export function SkeletonScorecard(){return<div className="bg-zinc-50 border border-zinc-100 rounded-xl px-4 py-3.5 pulse-soft"><div className="h-2 w-16 bg-zinc-200 rounded mb-2"/><div className="h-5 w-20 bg-zinc-200 rounded"/></div>;}
+export function SkeletonCard(){return<div className="bg-white border border-zinc-100 rounded-xl p-4 pulse-soft"><div className="h-2 w-20 bg-zinc-200 rounded mb-3"/><div className="h-36 bg-zinc-50 rounded"/></div>;}
+export function SkeletonTable(){return<div className="bg-white border border-zinc-100 rounded-xl p-4 pulse-soft"><div className="h-2 w-24 bg-zinc-200 rounded mb-3"/>{Array.from({length:5}).map((_,i)=><div key={i} className="flex gap-3 mb-2"><div className="h-3 flex-[2] bg-zinc-100 rounded"/><div className="h-3 flex-1 bg-zinc-100 rounded"/><div className="h-3 flex-1 bg-zinc-100 rounded"/></div>)}</div>;}
